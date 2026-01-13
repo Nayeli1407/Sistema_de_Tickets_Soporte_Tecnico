@@ -1,0 +1,29 @@
+body {
+    background-color: #f8f9fa;
+}
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+.btn-custom {
+    background-color: #4991a1;
+    color: white;
+    border-radius: 50px;
+}
+.btn-custom:hover {
+    background-color: #274344;
+}
+.form-control:focus {
+    border-color: #4991a1;
+    box-shadow: 0 0 5px #274344;
+}

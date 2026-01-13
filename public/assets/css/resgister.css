@@ -1,0 +1,24 @@
+body {
+    background-color: #f8f9fa;
+}
+.register-container {
+    width: 40%; /* 10% más ancho que antes */
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 5% auto;
+}
+.btn-custom {
+    background-color: #4991a1;
+    color: white;
+    border-radius: 50px;
+}
+.btn-custom:hover {
+    background-color: #274344 !important;
+}
+.form-control:focus {
+    border-color: #4991a1;
+    box-shadow: 0 0 5px #274344;
+}

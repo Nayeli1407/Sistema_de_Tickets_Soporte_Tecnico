@@ -1,0 +1,278 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #000000;
+}
+
+.header-top {
+    background-color: #4991a1;
+    padding: 10px 0;
+    color: white;
+}
+
+.header-top .social-icons a,
+.header-top .user-icons a {
+    color: white;
+    margin: 0 10px;
+}
+
+.navbar {
+    background-color: #274344;
+}
+
+.navbar a {
+    color: white !important;
+}
+
+.slider,
+.categories,
+.featured-ads,
+.testimonials {
+    padding: 50px 0;
+}
+
+.footer {
+    background-color: #274344;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer .col-md-3 {
+    margin-bottom: 20px;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #4991a1;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+/* Estilo para los iconos en círculo */
+.btn-circle {
+    border-radius: 50%;
+    /* Hace el botón redondo */
+    width: 40px;
+    /* Tamaño del círculo */
+    height: 40px;
+    /* Tamaño del círculo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    /* Elimina el padding interno */
+    font-size: 18px;
+    /* Ajusta el tamaño del icono */
+}
+
+/* Estilo para cambiar el color del icono cuando se pasa el ratón */
+.btn-circle:hover {
+    background-color: #274344;
+    /* Color de fondo al pasar el ratón */
+    color: white;
+    /* Color del icono */
+}
+
+/* Estilo para el texto sobre el carrusel */
+
+.carousel-caption h3,
+.carousel-caption p {
+    color: #fff;
+    /* Color del texto */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    /* Sombra para hacer el texto más legible */
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo oscuro semitransparente */
+    bottom: 50%;
+    padding: 20px;
+}
+
+.carousel-caption button {
+    border-radius: 25px; /* entre más alto, más redondo */
+    padding: 10px 25px;  /* opcional: mejora el tamaño */
+}
+
+
+/* Estilo de las tarjetas de categorías */
+.category-card {
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* Estilo para el icono de la categoría */
+.category-icon {
+    text-align: center;
+    padding: 30px;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para la descripción que aparece al hacer hover */
+.category-description {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #274344;
+    color: white;
+}
+
+/* Mostrar la descripción al hacer hover sobre la tarjeta */
+.category-card:hover .category-icon {
+    background-color: #56b2c7;
+    /* Cambiar color de fondo al hacer hover */
+}
+
+.category-card:hover .category-description {
+    display: block;
+}
+
+/* Estilo del texto */
+.category-description p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Efecto de hover para la tarjeta */
+.category-card:hover {
+    transform: scale(1.05);
+    /* Hace que la tarjeta se agrande un poco al hacer hover */
+}
+
+/* Estilo adicional para las tarjetas de anuncios destacados */
+.card {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* === FORZAR MISMO TAMAÑO PARA TODAS LAS TARJETAS === */
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Misma altura para las imágenes */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* El cuerpo toma el espacio restante */
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: scale(1.05); /* Hace que la tarjeta se agrande al pasar el mouse */
+}
+
+.card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.card-text {
+    color: #777;
+    font-size: 14px;
+}
+
+.badge {
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+/* Colores personalizados para las clasificaciones */
+.badge-warning {
+    background-color: #f39c12;
+}
+
+.badge-success {
+    background-color: #28a745;
+}
+
+.badge-danger {
+    background-color: #dc3545;
+}
+
+.badge-info {
+    background-color: #17a2b8;
+}
+
+.badge-primary {
+    background-color: #00ffaa;
+}
+
+.badge-secondary {
+    background-color: #6c757d;
+}
+
+.testimonial {
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    text-align: center;
+}
+
+.testimonial-text {
+    font-style: italic;
+    color: #555;
+}
+
+.testimonial h5 {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.testimonial small {
+    font-size: 14px;
+    color: #777;
+}
+
+.testimonial img {
+    width: 100px; /* Ajusta el tamaño según necesidad */
+    height: 100px; /* Debe ser igual al width para mantener la forma circular */
+    object-fit: cover; /* Asegura que la imagen se recorte bien dentro del círculo */
+    border-radius: 50%; /* Hace que la imagen sea completamente circular */
+    border: 3px solid #4991a1; /* Opcional: Agrega un borde para resaltar */
+    margin-bottom: 10px;
+}
+
+.bg-dark{
+    background-color:#4991a1 !important;
+}
